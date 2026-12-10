@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="BankAppTest/BankAppTest.csproj" />
-  <Project Path="BankLibrary/BankLibrary.csproj" />
-</Solution>
